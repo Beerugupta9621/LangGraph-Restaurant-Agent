@@ -1,0 +1,15 @@
+[project]
+name = "langgraph-restaurant-agent"
+version = "0.1.0"
+description = "A restaurant order management agent built with LangGraph and Groq"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "langchain-groq>=0.3.0",
+    "langgraph>=0.2.0",
+    "python-dotenv>=1.0.0",
+    "pydantic>=2.0.0",
+]
+
+[tool.uv]
+package = false
